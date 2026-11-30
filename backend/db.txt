@@ -1,0 +1,86 @@
+1. User
+- _id
+- fullName
+- username
+- email
+- password
+- profilePicture
+- phone
+- role
+- department
+- designation
+- isActive
+- isEmailVerified
+- lastLogin
+- createdAt
+- updatedAt
+
+
+
+2. Auth
+- _id
+- userId
+- refreshToken
+- tokenVersion
+- deviceInfo
+- ipAddress
+- expiresAt
+- isRevoked
+- createdAt
+- updatedAt
+
+
+
+3. Project
+- _id
+- projectName
+- projectKey
+- description
+- ownerId
+- members
+- status
+- startDate
+- dueDate
+- createdAt
+- updatedAt
+
+
+
+4. Ticket
+- _id
+- ticketNumber
+- title
+- description
+- projectId
+- createdBy
+- assignedTo
+- priority
+- status
+- category
+- tags
+- attachments
+- dueDate
+- estimatedHours
+- actualHours
+- isArchived
+- createdAt
+- updatedAt
+- resolvedAt
+- closedAt
+
+
+
+5. Comments
+- _id
+- ticketId
+- userId
+- parentCommentId
+- content
+- attachments
+- mentions
+- isEdited
+- editedAt
+- isDeleted
+- createdAt
+- updatedAt
+
