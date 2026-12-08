@@ -7,6 +7,8 @@ const healthRoutes = require("./src/routes/healthRoutes");
 const notFound = require("./src/middleware/notFound");
 const errorHandler = require("./src/middleware/errorHandler");
 
+const userRoutes = require("./src/routes/user.routes");
+
 const app = express();
 
 app.use(helmet());
@@ -25,6 +27,8 @@ app.get("/", (req, res) => {
 });
 
 app.use("/api/health", healthRoutes);
+
+app.use("/api/users", userRoutes);
 
 app.use(notFound);
 app.use(errorHandler);
