@@ -2,7 +2,7 @@ require("dotenv").config();
 
 const app = require("./app");
 const connectDB = require("./src/config/db");
-const mongoose = require("mongooose");
+const mongoose = require("mongoose");
 
 const PORT = process.env.PORT || 5000;
 let server;

@@ -5,7 +5,7 @@ const morgan = require("morgan");
 
 const healthRoutes = require("./src/routes/healthRoutes");
 const notFound = require("./src/middleware/notFound");
-const errorHandler = require("./middleware/errorHandler");
+const errorHandler = require("./src/middleware/errorHandler");
 
 const app = express();
 
