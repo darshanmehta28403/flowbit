@@ -1,4 +1,4 @@
-const User = require("./../schemas/user.schema");
+const User = require("../src/schemas/user.schema");
 const bcrypt = require("bcrypt");
 
 const createUser = async (userData) => {
